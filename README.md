@@ -16,6 +16,21 @@ A proposta da plataforma inclui recursos como:
 - Interface simples para facilitar o uso no dia a dia;
 - Estrutura preparada para futuras funcionalidades com inteligência financeira.
 
+## Caminho resumido do usuário
+
+O fluxo da plataforma foi pensado para ser simples e fácil de entender:
+
+1. **Acesso à plataforma** — o usuário entra pela tela inicial ou login.
+2. **Apresentação do projeto** — a interface mostra a proposta do Intellifin e seus principais objetivos.
+3. **Dashboard financeiro** — o usuário visualiza informações importantes sobre sua organização financeira.
+4. **Controle financeiro** — a pessoa acompanha receitas, despesas e possíveis indicadores.
+5. **Educação financeira** — o sistema apresenta conteúdos para melhorar o conhecimento financeiro, incluindo materiais para adultos e crianças.
+6. **Evolução do usuário** — com as informações organizadas, o usuário consegue entender melhor sua situação financeira e tomar decisões com mais segurança.
+
+De forma resumida, o caminho é:
+
+**Entrar na plataforma → visualizar informações financeiras → organizar dados → aprender sobre finanças → tomar melhores decisões.**
+
 ## Protótipo no Figma
 
 A interface do projeto pode ser visualizada no Figma pelo link abaixo:

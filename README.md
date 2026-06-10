@@ -80,6 +80,6 @@ Atualmente, o foco está na construção e organização da interface visual no 
 
 Desenvolvido por **Guilherme Galvão**.
 
----
+----
 
 Este repositório faz parte do desenvolvimento inicial da interface do projeto **Intellifin**.
